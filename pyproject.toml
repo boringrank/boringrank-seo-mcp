@@ -1,0 +1,7 @@
+[project]
+name = "boringrank-seo-mcp"
+version = "1.0.0"
+description = "Open-source MCP Server for white-hat backlink verification, noindex/AI-crawler checks, and 9-layer directory scoring by BoringRank."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
