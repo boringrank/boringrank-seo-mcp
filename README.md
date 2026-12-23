@@ -12,9 +12,13 @@
 
 ## Why We Built This MCP Server
 
-When we audited **403 backlink submissions** across our own **29 live production websites** (Nov 27, 2026), only **49 (12.2%)** were actually live with `HTTP 200` + a real HTML `<a>` link. Across **1,950+ free startup directories** audited logged-out, **43.1%** failed basic link verification, and across **10,300+ crawled sites**, **70** carried silent `noindex` directives blocking Google and AI answer engines.
+On December 4, 2026, BoringRank checked **363 source URL and target site pairs** while signed out. We found a matching link in **131 checks** (90 classified as dofollow and 41 as nofollow). In 207 checks the page loaded without a matching link in the returned HTML. The other 25 checks returned errors or failed.
 
-After introducing BoringRank's **9-layer screening + automated HTML re-verification** (Dec 4, 2026 re-check of 363 tracked records), verified live links jumped to **142 live links (43 verified true dofollow)**. This MCP server brings those exact white-hat verification primitives directly into **Claude Desktop, Cursor, Windsurf, and any MCP-compatible AI agent**.
+Those 363 checks included **142 records previously marked live**. We found the link again in 125 cases. In 13 cases the page loaded but the link was missing from the HTML. Two pages returned 404 and two checks were inconclusive. JavaScript and redirects can affect the result, so a missing match needs a browser check.
+
+[Read the study and counting rules](https://boringrank.com/cases) · [Check a public listing](https://boringrank.com/backlink-check)
+
+These results describe one sample on one date. They do not measure a 30-day retention rate, search index coverage or a ranking improvement.
 
 ---
 
